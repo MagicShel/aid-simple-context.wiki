@@ -1,11 +1,11 @@
 ## Reference
 * How Do I...?
-* [Command List](https://github.com/OnePunchVAM/aid-simple-context/wiki/Command-List)
+* [Command List](https://github.com/MagicShel/aid-simple-context/wiki/Command-List)
 * Community Content
 * License
 ## Getting Started
-* [Overview](https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview)
-* [What are Notes?](https://github.com/OnePunchVAM/aid-simple-context/wiki/What-are-Notes%3F)
+* [Overview](https://github.com/MagicShel/aid-simple-context/wiki/Overview)
+* [What are Notes?](https://github.com/MagicShel/aid-simple-context/wiki/What-are-Notes%3F)
 * Dressing the Scene
 * Building Your First Entry
 * Importing World Info
