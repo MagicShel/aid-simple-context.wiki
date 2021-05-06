@@ -30,26 +30,26 @@ Commands for loading different scenes and switching control over the player char
 
 #### Scene and Perspective
 * `/y` or `/you John` switches the user POV and control to the character "John" (only use with 2nd person perspective).
-* `/s` or `/scene Chapter 1` opens the [scene](#scenes) creation/editing menu for the scene with the label "Chapter 1".
-* `/l` or `/load Chapter 1` loads the [scene](#scenes) and executes any text to prompt as per configuration in the scene menu.
+* `/s` or `/scene Chapter 1` opens the [scene](https://github.com/MagicShel/aid-simple-context#scenes) creation/editing menu for the scene with the label "Chapter 1".
+* `/l` or `/load Chapter 1` loads the [scene](https://github.com/MagicShel/aid-simple-context#scenes) and executes any text to prompt as per configuration in the scene menu.
   * `/load Intro Scene, Cloudy Weather, Jack's POV, badly hurt, fluff prompt` loads multiple scenes at once.
   * `/l!` or `/load! loads the scene *without* executing any text to prompt / scene breaks.
 
 #### Context Definition
 Commands for creating and tweaking of context-related content, with examples. Each has a graphical menu to guide you through the process.
-* `/e` or `/entry John` creates or loads the world info [entry](#entries) with the label "John".
-* `/r` or `/rel John` opens the [relationship](#relationships) menu for "John".
-* `/t` or `/title ex wife` creates or loads the [title](#titles) with the label "ex wife".
-* `/k` or `/kill John` updates [entry](#entries) "John" and sets their status to dead.
-* `/revive Mary` updates [entry](#entries) "Mary" and sets their status to alive.
+* `/e` or `/entry John` creates or loads the world info [entry](https://github.com/MagicShel/aid-simple-context#entries) with the label "John".
+* `/r` or `/rel John` opens the [relationship](https://github.com/MagicShel/aid-simple-context#relationships) menu for "John".
+* `/t` or `/title ex wife` creates or loads the [title](https://github.com/MagicShel/aid-simple-context#titles) with the label "ex wife".
+* `/k` or `/kill John` updates [entry](https://github.com/MagicShel/aid-simple-context#entries) "John" and sets their status to dead.
+* `/revive Mary` updates [entry](https://github.com/MagicShel/aid-simple-context#entries) "Mary" and sets their status to alive.
 
 #### Advanced Usage
 Commands tailored towards power users, with examples.
-* `/f` or `/find Mary` searches and displays all [scenes](#scenes), [entries](#entries) and [titles](#titles) with the label "Mary".
+* `/f` or `/find Mary` searches and displays all [scenes](https://github.com/MagicShel/aid-simple-context#scenes), [entries](https://github.com/MagicShel/aid-simple-context#entries) and [titles](https://github.com/MagicShel/aid-simple-context#titles) with the label "Mary".
 * `/b` or `/ban John, Mary` prevents the entries "John" and "Mary" from being injected into context.
   * `/b` or `/ban` with no entries specified will clear all previous bans.
 * `/flush` will clear state.displayStats in the rare case that it bugs out.
-* `@`, `#`, `$`, `%`, or `^` are [quick entry creation](#quick-entry-access) symbols that correspond with each entry type. Left to right, they are `Character`, `Location`, `Thing`, `Faction`, and `Other`.
+* `@`, `#`, `$`, `%`, or `^` are [quick entry creation](https://github.com/MagicShel/aid-simple-context#quick-entry-access) symbols that correspond with each entry type. Left to right, they are `Character`, `Location`, `Thing`, `Faction`, and `Other`.
   * `#Hogwarts: is a school for wizards: is a large castle: is a place of great mystery` creates the location entry with the label "Hogwarts" and fills in each of the entry's fields with the corresponding information, separated by `:`s.
   * `#Hogwarts+2:  with tall gothic spires` appends the included information to the second field of the entry labeled "Hogwarts" such that it now reads `is a large castle with tall gothic spires`.
   * `@convert!: John Smith, Jane Smith, Mary` will add all vanilla WIs with the keys "John Smith", "Jane Smith", and "Mary" as SC2 character entries.
