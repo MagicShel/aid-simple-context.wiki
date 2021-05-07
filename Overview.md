@@ -2,7 +2,7 @@
 [Simple Context](https://github.com/MagicShel/aid-simple-context/tree/v1) was a script released in early March 2021 allowing users to exert more control over the AI with simple commands for setting things like time and place. [Simple Context 2](https://github.com/MagicShel/aid-simple-context/tree/main) aims to drastically expand upon these features by providing users with a suite of new tools and a easy-to-use interface.
 
 #### What is Context?
-The term "context" here refers to both the narrative context of a user's story (setting, characters, and other relevant data) AND [the text that the AI uses to create responses](https://wiki.aidungeon.io/wiki/Context). While not necessary for using Simple Context 2, being aware of the latter's [memory limitations and structure](https://github.com/RinterWaptor/AID-research/wiki/Understanding-the-limitations) can significantly enhance the utility of the script.
+The term "context" here refers to both the narrative context of a user's story (setting, characters, other relevant data) AND [the text that the AI uses to create responses](https://wiki.aidungeon.io/wiki/Context). While not necessary for using Simple Context 2, being aware of the latter's [memory limitations and structure](https://github.com/RinterWaptor/AID-research/wiki/Understanding-the-limitations) can significantly enhance the utility of the script.
 
 #### What's with the Emojis?
 Simple Context 2 features an minimalist emoji-based interface for ease of use. 
@@ -12,7 +12,7 @@ Simple Context 2 features an minimalist emoji-based interface for ease of use.
 +⛈️#500: It is a dark and stormy night
 ```
 
-Much of the interface is completely customizable (emojis included), and the whole thing can be minimized or even hidden from view if desired. Most [commands](https://github.com/MagicShel/aid-simple-context/wiki/Command-List) and the bulk of SC2's functionality can be enjoyed without any visual elements or interruption to play. And if emojis aren't your thing, you can even replace them with plain text.
+Much of the interface is completely customizable (emojis included), and the whole thing can be minimized or even hidden from view if desired. Most [commands](https://github.com/MagicShel/aid-simple-context/wiki/Command-List) and the bulk of SC2's functionality can be enjoyed without any visual elements or interruption to play. You can even replace all of the emojis with plain text if you wish.
 
 Detailed menu navigation instructions for more advanced features and customization can be found on their respective pages.
 
