@@ -1,5 +1,5 @@
 ## Reference
-* FAQ
+* [FAQ](https://github.com/MagicShel/aid-simple-context/wiki/Frequently-Asked-Questions)
 * [Command List](https://github.com/MagicShel/aid-simple-context/wiki/Command-List)
 * Community Content
 * License
