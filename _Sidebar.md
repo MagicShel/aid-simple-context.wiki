@@ -1,5 +1,5 @@
 ## Reference
-* How Do I...?
+* FAQ
 * [Command List](https://github.com/MagicShel/aid-simple-context/wiki/Command-List)
 * Community Content
 * License
@@ -10,7 +10,6 @@
 * Building Your First Entry
 * Importing World Info
 * Debugging and Configuration
-* FAQ and SC1 Migration
 ## Intermediate Usage
 #### Scene and Perspective
   * Global vs Scene Notes
