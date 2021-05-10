@@ -70,5 +70,5 @@ Removing a note is quick and easy. Just type `+` and the note's label without an
 Creating and using notes is at the heart of Simple Context 2 as they can be found in everything from Scenes to Entries and beyond! On the next page we'll cover the basics of using `Scenes` to create collections of notes.
 
 ------------
-[<p align="right">Dressing the Scene ➡</p>]()
+[<p align="right">Dressing the Scene ➡</p>](https://github.com/MagicShel/aid-simple-context/wiki/Dressing-the-Scene)
 [⬅ Overview](https://github.com/MagicShel/aid-simple-context/wiki/Overview)
