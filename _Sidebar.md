@@ -2,6 +2,7 @@
 * [FAQ](https://github.com/MagicShel/aid-simple-context/wiki/Frequently-Asked-Questions)
 * [Command List](https://github.com/MagicShel/aid-simple-context/wiki/Command-List)
 * Community Content
+* Deprecated Features
 * License
 ## Getting Started
 * [Overview](https://github.com/MagicShel/aid-simple-context/wiki/Overview)
