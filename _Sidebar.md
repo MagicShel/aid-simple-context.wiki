@@ -12,24 +12,22 @@
 * Importing World Info
 * Debugging and Configuration
 ## Intermediate Usage
-#### Scene and Perspective
+#### Scenes
   * Global vs Scene Notes
   * Prompts and
   * Swapping Character Control
-#### Entries and Relations
+#### Entries
+  * The 5 Types of Entries
   * Main, Seen, Heard, Topic
-  * Entry types
   * Aspects
+  * Entry Settings
   * Soft Links
-  * Family, Pronouns, and Zombies
-  * Trailing and Persistent Notes
 ## Advanced Usage
 #### Power User Features
   * Shortcut Commands
-  * Custom Titles
   * Formats and STOP Words
   * Regex Keys
   * Advanced Debugging
 #### Behind the Curtain
-  * How Entries are Weighted
+  * How Context is Weighted
   * Modifying the Script
