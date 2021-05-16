@@ -19,7 +19,7 @@
 #### Entries
   * The 5 Types of Entries
   * Main, Seen, Heard, Topic
-  * [Aspects] (https://github.com/MagicShel/aid-simple-context/wiki/Aspects)
+  * [Aspects](https://github.com/MagicShel/aid-simple-context/wiki/Aspects)
   * Entry Settings
   * Soft Links
 ## Advanced Usage
